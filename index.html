@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sorting Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Sorting Visualizer </h1>
+
+<!-- ✅ CONTROLS MOVED TO TOP -->
+<div class="controls">
+
+    <input type="text" id="userInput" placeholder="5,3,8,1">
+    <button onclick="useInput()">Use Input</button>
+
+    <br><br>
+
+    <select id="algo" onchange="updateInfo()">
+        <option value="bubble">Bubble</option>
+        <option value="selection">Selection</option>
+        <option value="insertion">Insertion</option>
+    </select>
+
+    <button onclick="generateArray()">Generate</button>
+    <button onclick="startSort()">Start</button>
+    <button onclick="prevStep()">Prev</button>
+    <button onclick="nextStep()">Next</button>
+
+    Speed:
+    <input type="range" id="speed" min="10" max="300" value="100">
+
+</div>
+
+<div class="main">
+
+    <!-- BARS -->
+    <div id="array"></div>
+
+    <!-- INFO PANEL -->
+    <div class="info">
+        <h2 id="algoName"></h2>
+
+        <h3>Definition</h3>
+        <p id="definition"></p>
+
+        <h3>How it Works</h3>
+        <p id="working"></p>
+
+        <h3>Complexity</h3>
+        <p>Best: <span id="best"></span></p>
+        <p>Average: <span id="avg"></span></p>
+        <p>Worst: <span id="worst"></span></p>
+        <p>Space: <span id="space"></span></p>
+
+        <h3>Properties</h3>
+        <p>Stable: <span id="stable"></span></p>
+
+        <h3>Use Case</h3>
+        <p id="use"></p>
+
+        <h3>Stats</h3>
+        <p>Comparisons: <span id="comp">0</span></p>
+        <p>Swaps: <span id="swap">0</span></p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

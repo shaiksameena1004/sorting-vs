@@ -1,0 +1,47 @@
+body {
+    background: #0f172a;
+    color: white;
+    text-align: center;
+    font-family: Arial;
+}
+
+.main {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+#array {
+    display: flex;
+    align-items: flex-end;
+    height: 300px;
+    width: 60%;
+    border: 1px solid #333;
+}
+
+.bar {
+    margin: 2px;
+    background: linear-gradient(to top, #7c3aed, #22d3ee);
+    display: flex;
+    justify-content: center;
+    font-size: 10px;
+    color: white;
+}
+
+.info {
+    width: 30%;
+    margin-left: 20px;
+    background: #1e293b;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.controls {
+    margin-top: 15px;
+}
+
+button, input, select {
+    padding: 6px;
+    margin: 5px;
+}
